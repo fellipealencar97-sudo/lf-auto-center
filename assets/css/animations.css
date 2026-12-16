@@ -14,8 +14,7 @@ html.has-js body:not(.page-enter) .hero-grid > .hero-workshop-frame,
 html.has-js body:not(.page-enter) .hero-grid > .hero-visual,
 html.has-js body:not(.page-enter) .page-hero .container > *,
 html.has-js body:not(.page-enter) .page-intro-grid > * {
-  opacity: 0;
-  transform: translateY(20px);
+  transform: translateY(10px);
 }
 
 body.page-enter .hero-grid > div:first-child,
