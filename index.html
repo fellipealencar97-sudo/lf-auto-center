@@ -8,6 +8,8 @@
   <meta name="description" content="LF Auto Center na Av. Marechal Floriano Peixoto, 9659 — Boqueirão, Curitiba - PR. Especialistas em Embreagem, Freios, Suspensão, Geometria, Alinhamento, Pneus, Injeção Eletrônica, Troca de Óleo e Correia Dentada. Nota 5.0 no Google.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://lfautocenter.com.br/">
+  <link rel="preload" as="image" href="assets/img/fachada-lf-auto-center-mobile.jpg" media="(max-width: 959px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/fachada-lf-auto-center.jpg" media="(min-width: 960px)" fetchpriority="high">
 
   <!-- Open Graph / Compartilhamento -->
   <meta property="og:type" content="website">
@@ -287,13 +289,17 @@
 
         <!-- Foto Real da Oficina no Lado Direito da Hero -->
         <figure class="hero-workshop-frame">
-          <img
-            src="assets/img/oficina/oficina-interna.jpg"
-            alt="Veículo em manutenção na rampa de alinhamento e suspensão dentro da LF Auto Center em Curitiba"
-            class="hero-workshop-frame__img"
-            width="540"
-            height="675"
-          >
+          <picture>
+            <source media="(max-width: 768px)" srcset="assets/img/oficina/oficina-interna-mobile.jpg">
+            <img
+              src="assets/img/oficina/oficina-interna.jpg"
+              alt="Veículo em manutenção na rampa de alinhamento e suspensão dentro da LF Auto Center em Curitiba"
+              class="hero-workshop-frame__img"
+              width="540"
+              height="675"
+              fetchpriority="high"
+            >
+          </picture>
           <figcaption class="hero-workshop-frame__caption">
             <span class="hero-workshop-frame__dot" aria-hidden="true"></span>
             Estrutura própria com rampa de alinhamento, elevadores e diagnóstico técnico
