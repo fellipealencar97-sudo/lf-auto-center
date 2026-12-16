@@ -503,11 +503,14 @@ button {
   justify-content: space-between;
   overflow-y: auto;
   transform: translateX(-100%);
-  transition: transform var(--duration-base) var(--ease-premium);
+  visibility: hidden;
+  transition: transform var(--duration-base) var(--ease-premium), visibility 0s linear var(--duration-base);
 }
 
 .mobile-drawer.is-open {
   transform: translateX(0);
+  visibility: visible;
+  transition: transform var(--duration-base) var(--ease-premium), visibility 0s linear 0s;
 }
 
 .mobile-drawer__top {

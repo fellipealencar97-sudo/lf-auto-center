@@ -93,6 +93,8 @@ function initMobileMenu() {
 
   if (!toggleBtn || !drawer || !backdrop) return;
 
+  drawer.inert = true;
+
   const setMenuState = (isOpen) => {
     toggleBtn.setAttribute('aria-expanded', String(isOpen));
     toggleBtn.setAttribute(
@@ -101,6 +103,7 @@ function initMobileMenu() {
     );
     drawer.classList.toggle('is-open', isOpen);
     drawer.setAttribute('aria-hidden', String(!isOpen));
+    drawer.inert = !isOpen;
     backdrop.classList.toggle('is-open', isOpen);
     document.body.classList.toggle('menu-open', isOpen);
 
