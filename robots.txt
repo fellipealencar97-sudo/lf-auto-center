@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lfautocenter.com.br/sitemap.xml

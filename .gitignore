@@ -1,0 +1,12 @@
+# Arquivos internos de governança (manter apenas local)
+AGENTS.md
+GEMINI.md
+agents/
+
+# Arquivos temporários do sistema e ambiente
+.DS_Store
+**/.DS_Store
+.env
+.env.*
+*.log
+.vercel
